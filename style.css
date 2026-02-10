@@ -1,0 +1,271 @@
+/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f9f8;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background-color: #2d6a4f;
+    color: white;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+.icons a {
+    color: white;
+    margin-left: 15px;
+    font-size: 1.2rem;
+}
+.icons a:hover {
+    text-decoration: underline;
+}
+
+/* Button */
+.btn {
+    background: #52b788;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+.btn:hover {
+    background: #40916c;
+}
+
+/* Categories */
+.categories {
+    text-align: center;
+    padding: 50px 20px;
+}
+.categories h2 {
+    margin-bottom: 30px;
+}
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 0 40px;
+}
+.category-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+.category-card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 15px 15px 0 0;
+    object-fit: cover;
+}
+.category-card h3 {
+    padding: 15px;
+}
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    background: #2d6a4f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* 🌿 Modern Login & Register Page */
+body.login-page, body.register-page {
+    background: linear-gradient(135deg, #a8e063, #56ab2f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 40px;
+    width: 360px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    color: #fff;
+}
+
+.form-container h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #fff;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.9);
+    font-size: 15px;
+    color: #333;
+    outline: none;
+    transition: 0.3s ease;
+}
+.form-container input:focus {
+    background: #fff;
+    box-shadow: 0 0 5px #66bb6a;
+}
+
+.form-container button {
+    width: 95%;
+    padding: 12px;
+    background: #2e7d32;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+.form-container button:hover {
+    background: #1b5e20;
+    transform: translateY(-2px);
+}
+
+.form-container a {
+    color: #c8e6c9;
+    text-decoration: none;
+    font-size: 14px;
+}
+.form-container a:hover {
+    text-decoration: underline;
+}
+.form-container p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* 🌿 Cart and Checkout Style */
+.cart-container, .checkout-container {
+    width: 80%;
+    margin: 40px auto;
+    background: #f9fff7;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cart-container h2, .checkout-container h2 {
+    color: #2f7a4f;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+    background: #c9f7d7;
+    color: #2f7a4f;
+    font-weight: bold;
+}
+
+.remove-btn {
+    color: red;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.cart-summary {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.checkout-btn {
+    background: #2f7a4f;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.checkout-btn:hover {
+    background: #46a066;
+}
+
+.checkout-container form {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: auto;
+}
+
+.checkout-container label {
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #2f7a4f;
+}
+
+.checkout-container input, .checkout-container textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+.remove-btn {
+    text-decoration: none;
+    color: #fff;
+    background: #c62828;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.remove-btn:hover {
+    background: #b71c1c;
+}
